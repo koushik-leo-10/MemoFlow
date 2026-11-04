@@ -1,0 +1,66 @@
+├── assets/                  # Public static assets & images
+├── src/                     # Source code directory
+│   ├── assets/              # App-specific SVG or image assets
+│   ├── components/          # Reusable React UI components
+│   │   ├── NoteCard.tsx     # Card component displaying summary metadata for each note
+│   │   └── NoteEditor.tsx   # Note viewer, writer, PDF exporter, and search highlighter
+│   ├── App.tsx              # Main application bento dashboard layout & state engine
+│   ├── index.css            # Tailwind CSS style declarations & global custom fonts
+│   ├── main.tsx             # React DOM root mounting entrypoint
+│   └── types.ts             # Shared TypeScript definitions (e.g., Note, Category)
+├── .env.example             # Documented template for environmental variable configuration
+├── .gitignore               # Ignored build artifacts and package dependencies
+├── index.html               # Main SPA index container
+├── metadata.json            # AI Studio applet configuration, naming, and permissions
+├── package.json             # Applet dependencies (React, Recharts, jsPDF, Tailwind, Lucide)
+├── tsconfig.json            # TypeScript configuration settings
+└── vite.config.ts           # Vite Bundler & development server configuration
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+├── assets/                  # Public static assets & images
+├── src/                     # Source code directory
+│   ├── assets/              # App-specific SVG or image assets
+│   ├── components/          # Reusable React UI components
+│   │   ├── NoteCard.tsx     # Card component displaying summary metadata for each note
+│   │   └── NoteEditor.tsx   # Note viewer, writer, PDF exporter, and search highlighter
+│   ├── App.tsx              # Main application bento dashboard layout & state engine
+│   ├── index.css            # Tailwind CSS style declarations & global custom fonts
+│   ├── main.tsx             # React DOM root mounting entrypoint
+│   └── types.ts             # Shared TypeScript definitions (e.g., Note, Category)
+├── .env.example             # Documented template for environmental variable configuration
+├── .gitignore               # Ignored build artifacts and package dependencies
+├── index.html               # Main SPA index container
+├── metadata.json            # AI Studio applet configuration, naming, and permissions
+├── package.json             # Applet dependencies (React, Recharts, jsPDF, Tailwind, Lucide)
+├── tsconfig.json            # TypeScript configuration settings
+└── vite.config.ts           # Vite Bundler & development server configuration

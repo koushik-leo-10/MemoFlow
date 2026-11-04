@@ -1,0 +1,6 @@
+{
+  "name": "Notes",
+  "description": "A clean, modern Notes application with Markdown support, categories, search, and browser-based persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
